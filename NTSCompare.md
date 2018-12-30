@@ -1,0 +1,15 @@
+This page documents the differences between the NetTopology Suite and DotSpatial.Topology .dlls.  
+
+[IBasicGeometry Comparison ](-IBasicGeometry)
+[IGeometry Comparison ](-IGeometry)
+[Graph Component Comparison ](-GraphComponent)
+[ISet Comparison ](-ISet)
+[ISet<T> Comparison ](-ISetT)
+[NodeBase Comparison ](-NodeBaseI)
+[EdgeEnd Comparison ](-EdgeEnd)
+[EdgeEndStar Comparison ](-EdgeEndStar)
+[GeometryGraphOperation Comparison  ](-GeometryGraphOperation)
+[PlanarGraph Comparison ](-PlanarGraph)
+[SinglePassNoder Comparison ](-SinglePassNoder)
+[AbstractRtree Comparison ](-AbstractRtree)
+[EdgeRing Comparison ](-EdgeRing)

@@ -1,0 +1,26 @@
+||Passed\Failed||Projected Coordinate System||Error Amount\Error Message||
+|Passed|RT385gonO|Passed|
+|Passed|SWEREF992315|Passed|
+|Passed|SWEREF991545|Passed|
+|Passed|RT9025gonV|Passed|
+|Passed|SWEREF99TM|Passed|
+|Passed|SWEREF991800|Passed|
+|Passed|RT3825gonO|Passed|
+|Passed|RT9075gonV|Passed|
+|Passed|RT900gon|Passed|
+|Passed|SWEREF991630|Passed|
+|Passed|RT3875gonV|Passed|
+|Passed|SWEREF991330|Passed|
+|Passed|RT385gonV|Passed|
+|Passed|SWEREF991715|Passed|
+|Passed|SWEREF991500|Passed|
+|Passed|SWEREF991845|Passed|
+|Passed|RT3825gonV|Passed|
+|Passed|SWEREF991200|Passed|
+|Passed|RT9025gonO|Passed|
+|Passed|RT905gonV|Passed|
+|Passed|SWEREF992015|Passed|
+|Passed|SWEREF992145|Passed|
+|Passed|RT380gon|Passed|
+|Passed|SWEREF991415|Passed|
+|Passed|RT905gonO|Passed|

@@ -1,0 +1,16 @@
+||Passed\Failed||Projected Coordinate System||Error Amount\Error Message||
+|Passed|NAD1983StatePlaneSouthCarolinaFIPS3900FeetIntl|Passed|
+|Passed|NAD1983StatePlaneMichiganNorthFIPS2111FeetIntl|Passed|
+|Passed|NAD1983StatePlaneOregonNorthFIPS3601FeetIntl|Passed|
+|Passed|NAD1983StatePlaneArizonaEastFIPS0201FeetIntl|Passed|
+|Passed|NAD1983StatePlaneMontanaFIPS2500FeetIntl|Passed|
+|Passed|NAD1983StatePlaneNorthDakotaNorthFIPS3301FeetIntl|Passed|
+|Passed|NAD1983StatePlaneOregonSouthFIPS3602FeetIntl|Passed|
+|Passed|NAD1983StatePlaneMichiganSouthFIPS2113FeetIntl|Passed|
+|Passed|NAD1983StatePlaneArizonaWestFIPS0203FeetIntl|Passed|
+|Passed|NAD1983StatePlaneUtahSouthFIPS4303FeetIntl|Passed|
+|Passed|NAD1983StatePlaneMichiganCentralFIPS2112FeetIntl|Passed|
+|Passed|NAD1983StatePlaneNorthDakotaSouthFIPS3302FeetIntl|Passed|
+|Passed|NAD1983StatePlaneArizonaCentralFIPS0202FeetIntl|Passed|
+|Passed|NAD1983StatePlaneUtahNorthFIPS4301FeetIntl|Passed|
+|Passed|NAD1983StatePlaneUtahCentralFIPS4302FeetIntl|Passed|

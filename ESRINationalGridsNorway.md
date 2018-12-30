@@ -1,0 +1,20 @@
+||Passed\Failed||Projected Coordinate System||Error Amount\Error Message||
+|Passed|NGO1948OsloNorwayZone4|Passed
+|Passed|NGO1948OsloKommune|Passed
+|Passed|NGO1948BaerumKommune|Passed
+|Passed|NGO1948OsloNorwayZone3|Passed
+|Passed|NGO1948OsloNorwayZone7|Passed
+|Passed|NGO1948NorwayZone1|Passed
+|Passed|NGO1948NorwayZone4|Passed
+|Passed|NGO1948OsloNorwayZone8|Passed
+|Passed|NGO1948OsloNorwayZone2|Passed
+|Passed|NGO1948OsloNorwayZone1|Passed
+|Passed|NGO1948NorwayZone7|Passed
+|Passed|NGO1948NorwayZone2|Passed
+|Passed|NGO1948NorwayZone6|Passed
+|Passed|NGO1948Bergenhalvoen|Passed
+|Passed|NGO1948OsloNorwayZone5|Passed
+|Passed|NGO1948NorwayZone8|Passed
+|Passed|NGO1948NorwayZone5|Passed
+|Passed|NGO1948NorwayZone3|Passed
+|Passed|NGO1948OsloNorwayZone6|Passed

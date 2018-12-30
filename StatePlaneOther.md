@@ -1,0 +1,18 @@
+||Passed\Failed||Projected Coordinate System||Error Amount\Error Message||
+|Passed|NADMichiganStatePlaneMichiganSouthFIPS2113|Passed|
+|Passed|OldHawaiianStatePlaneHawaii5FIPS5105|Passed|
+|Passed|NADMichiganStatePlaneMichiganCentralOldFIPS2102|Passed|
+|Passed|NAD1983HARNGuamMapGrid|Passed|
+|Passed|OldHawaiianStatePlaneHawaii1FIPS5101|Passed|
+|Passed|OldHawaiianStatePlaneHawaii2FIPS5102|Passed|
+|Passed|PuertoRicoStatePlanePuertoRicoFIPS5201|Passed|
+|Passed|NADMichiganStatePlaneMichiganWestOldFIPS2103|Passed|
+|Passed|NADMichiganStatePlaneMichiganNorthFIPS2111|Passed|
+|Passed|PuertoRicoStatePlaneVirginIslandsStCroixFIPS5202|Passed|
+|Passed|NADMichiganStatePlaneMichiganCentralFIPS2112|Passed|
+|Passed|OldHawaiianStatePlaneHawaii4FIPS5104|Passed|
+|Passed|OldHawaiianStatePlaneHawaii3FIPS5103|Passed|
+|Passed|NADMichiganStatePlaneMichiganEastOldFIPS2101|Passed|
+|Passed|AmericanSamoa1962StatePlaneAmericanSamoaFIPS5300|Passed|
+|Passed|NAD1983HARNUTMZone2S|Passed|
+

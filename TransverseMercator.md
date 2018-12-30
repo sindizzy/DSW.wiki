@@ -1,0 +1,19 @@
+||Passed\Failed||Projected Coordinate System||Error Amount\Error Message||
+|Passed|WGS1984lo21|Passed|
+|Passed|WGS1984lo18|Passed|
+|Passed|WGS1984lo30|Passed|
+|Passed|WGS1984lo27|Passed|
+|Passed|WGS1984lo29|Passed|
+|Passed|WGS1984lo20|Passed|
+|Passed|WGS1984lo32|Passed|
+|Passed|WGS1984lo24|Passed|
+|Passed|WGS1984lo31|Passed|
+|Passed|WGS1984lo26|Passed|
+|Passed|WGS1984lo33|Passed|
+|Passed|WGS1984lo19|Passed|
+|Passed|WGS1984lo16|Passed|
+|Passed|WGS1984lo17|Passed|
+|Passed|WGS1984lo22|Passed|
+|Passed|WGS1984lo25|Passed|
+|Passed|WGS1984lo28|Passed|
+|Passed|WGS1984lo23|Passed|
