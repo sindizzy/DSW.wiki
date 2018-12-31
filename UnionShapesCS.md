@@ -4,7 +4,7 @@ This example shows how to use a newly added extension method that allows for int
 
 [Image:UnionIntersecting.png)(Image_UnionIntersecting.png)
 
-{code:c#}
+```cs
         public void UnionShapes()
         {
             IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Centroids.shp");
@@ -14,4 +14,4 @@ This example shows how to use a newly added extension method that allows for int
             if (sfd.ShowDialog() != DialogResult.OK) return;
             result.SaveAs(sfd.FileName, true);
         }
-{code:c#}
+```

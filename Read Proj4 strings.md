@@ -1,7 +1,7 @@
 This is sample code for reprojecting a point by reading a Proj4 String
 
 C# Sample Code
-{code:C#}
+```cs
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -38,10 +38,10 @@ namespace Sample_Code_Reading_Proj4
         }      
     }
 }
-{code:c#}
+```
 
 VB.Net Sample Code
-{code:vb.net}
+```visualbasic
 Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.Data
@@ -74,4 +74,4 @@ Namespace Sample_Code_Reading_Proj4
 		End Sub
 	End Class
 End Namespace
-{code:vb.net}
+```

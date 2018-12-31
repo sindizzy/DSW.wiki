@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Polygon Feature Set
 
-{code:vb.net}
+```visualbasic
 Imports System.Spatial.Data
 Imports System.Spatial.Geometries
 
@@ -21,4 +21,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	Next
 	fs.SaveAs("C:\Temp\test.shp", True)
 End Sub
-{code:vb.net}
+```

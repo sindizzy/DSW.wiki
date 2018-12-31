@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to open an existing shapefile and save that shapefile with a new file name.
 
-{code:c#}
+```cs
 using DotSpatial.Data;
 
 
@@ -12,4 +12,4 @@ using DotSpatial.Data;
             //Saves the open shapefile
             fs.SaveAs(@"C:\[Your File Path](Your-File-Path)\Municipalities_Test.shp", true);
         }
-{code:c#}
+```

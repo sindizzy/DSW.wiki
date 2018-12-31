@@ -1,6 +1,6 @@
 This code demonstrates the method for declaring a new coordinate and creating a point from that coordinate. 
 
-{code:c#}
+```cs
 using DotSpatial.Topology;
 using DotSpatial.Common;
 
@@ -14,4 +14,4 @@ using DotSpatial.Common;
             //displayes the new point's x and y coordiantes
             MessageBox.Show("Point p is: x= " + p.X + " & y= "  + p.Y);    
         }
-{code:c#}
+```

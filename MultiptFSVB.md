@@ -1,6 +1,6 @@
 ##  Sample code that demonstrates how to create a new Multi Point Feature Set
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Data
 Imports DotSpatial.Geometries
 
@@ -15,4 +15,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	Next
 	fs.SaveAs("C:\Temp\test.shp", True)
 End Sub
-{code:vb.net}
+```

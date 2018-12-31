@@ -4,7 +4,7 @@ This code will take a feature set that does not have any spatial information and
 
 Sample code for VB.net
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Projections
 
 'Code for defining a geographic coordinate system for a feature set
@@ -32,11 +32,11 @@ Imports DotSpatial.Projections
 
     End Sub
 End Class
-{code:vb.net}
+```
 
 Sample Code for C#
 
-{code:C#}
+```cs
 Imports DotSpatial.Projections
 
 //Code for defining a geographic coordinate system for a feature set
@@ -63,4 +63,4 @@ private void btnDefine_Click(System.Object sender, System.EventArgs e)
     MessageBox.Show("The feature was successfully been projected.");
 
 }
-{code:C#}
+```

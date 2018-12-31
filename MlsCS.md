@@ -1,6 +1,6 @@
 Sample code that demonstrates how to create a multilinestring from randomly generated coordinates.
 
-{code:C#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -20,4 +20,4 @@ using DotSpatial.Topology.Geometries;
             }
             Mls = new MultiLineString(ls);
         }
-{code:C#}
+```

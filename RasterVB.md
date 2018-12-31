@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to open a BGD Raster
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Data
 
 Private Sub button1_Click(sender As Object, e As EventArgs)
@@ -10,4 +10,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	r.GetStatistics()
 	Dim value As Double = r.Maximum
 End Sub
-{code:vb.net}
+```

@@ -4,7 +4,7 @@ This example shows how to use a newly added extension method that allows for int
 
 [Image:UnionIntersecting.png)(Image_UnionIntersecting.png)
 
-{code:VB.Net}
+```visualbasic
 Public Sub UnionShapes()
 	Dim fs As New FeatureSet()
 	fs.Open()
@@ -16,4 +16,4 @@ Public Sub UnionShapes()
 	End If
 	result.SaveAs(sfd.FileName, True)
 End Sub
-{code:VB.Net}
+```

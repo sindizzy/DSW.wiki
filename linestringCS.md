@@ -1,6 +1,6 @@
 Creating a new linestring and calculating the length
 
-{code:c#}
+```cs
 using DotSpatial.Topology;
 using DotSpatial.Common;
 
@@ -23,4 +23,4 @@ using DotSpatial.Common;
             //Displays the length of the linstring
             MessageBox.Show("The length of the linstring is: " + length);
         }
-{code:c#}
+```

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to open a raster and get the maximum value for the raster cells.
 Be sure to install the GDAL extension if you want to view different types of files.
-{code:c#}
+```cs
 using DotSpatial.Data;
 
  private void button1_Click(object sender, EventArgs e)
@@ -10,4 +10,4 @@ using DotSpatial.Data;
             double value = r.Maximum;
         }
 
-{code:c#}
+```

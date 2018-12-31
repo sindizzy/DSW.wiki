@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Point Feature
 
-{code:c#}
+```cs
 using DotSpatial.Data;
 using DotSpatial.Geometries;
 
@@ -18,4 +18,4 @@ using DotSpatial.Geometries;
             fs.Features.Add(f);
             fs.SaveAs("C:\\Temp\\test.shp", true);
         }
-{code:c#}
+```

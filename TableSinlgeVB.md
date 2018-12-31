@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the value of a single cell in an attribute table.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Data
 Imports System.Windows.Forms
 
@@ -13,4 +13,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 		Dim val As Object = dtOriginal.Rows(row)("LENGTH")
 	Next
 End Sub
-{code:vb.net}
+```

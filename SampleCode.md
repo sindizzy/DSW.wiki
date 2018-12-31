@@ -1,9 +1,12 @@
 # Sample code
-z
+
 This page documents how to access the basic functions within this library.
 Point/Line.Polygon
+
 Creating a new point [C#](PointCS) [VB.net](PointVB)
+
 Creating a new linestring [C#](linestringCS) [VB.net](LinestringVB)
+
 Creating a new polygon [C#](PolygonCS) [VB.net](PolygonVB)
 Creating a new polygon with holes [C#](HolesCS) [VB.net](HolesVB)
 

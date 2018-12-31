@@ -1,6 +1,6 @@
 Sample that demonstrates how to create a multipoint from randomly generated coordinates
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 
@@ -12,4 +12,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	Next
 	Dim Mps As New MultiPoint(c)
 End Sub
-{code:vb.net}
+```

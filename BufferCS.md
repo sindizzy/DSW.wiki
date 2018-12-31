@@ -1,6 +1,6 @@
 Sample code that demonstrates how to buffer a randomly generated point.
 
-{code:c#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -13,4 +13,4 @@ private void button1_Click(object sender, EventArgs e)
             //This will get the area of the buffer.
             double area = p.Buffer(500).Area;
         }
-{code:c#}
+```

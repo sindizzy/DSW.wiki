@@ -1,6 +1,6 @@
 Sample code that demonstrates how to buffer a randomly generated point.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 
@@ -12,4 +12,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	'This will get the area of the buffer.
 	Dim area As Double = p.Buffer(500).Area
 End Sub
-{code:vb.net}
+```

@@ -1,6 +1,6 @@
 ## Sample code for loop through a Feature Set's attribute table and get all the values
 
-{code:c#}
+```cs
 using System.Windows.Forms;
 using DotSpatial.Topology;
 using DotSpatial.Data;
@@ -15,4 +15,4 @@ using DotSpatial.Data;
                 object[]() original = dtOriginal.Rows[row](row).ItemArray;
             }
         }
-{code:c#}
+```

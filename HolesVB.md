@@ -1,6 +1,6 @@
 Sample code demonstrating how to create a polygon that contains holes.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 
@@ -38,4 +38,4 @@ Imports DotSpatial.Topology.Geometries
 				MessageBox.Show(ex.Message)
 			End Try
 		End Sub
-{code:vb.net}
+```

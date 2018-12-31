@@ -1,6 +1,6 @@
 Sample code that demonstrates how to create a multilinestring from randomly generated coordinates.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 
@@ -18,4 +18,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	Mls = New MultiLineString(ls)
 
 End Sub
-{code:vb.net}
+```

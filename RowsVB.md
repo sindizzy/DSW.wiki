@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the number of rows in a feature set.
 
-{code:vb.net}
+```visualbasic
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 
@@ -10,4 +10,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	fs.Open("C:\Temp\roads.shp")
 	Dim numRows As Double = fs.NumRows()
 End Sub
-{code:vb.net}
+```

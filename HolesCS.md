@@ -1,6 +1,6 @@
 Sample code showing how to generate a polygon from random points that contains a hole.
 
-{code:c#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -36,4 +36,4 @@ using DotSpatial.Topology.Geometries;
             //This passes the Ring, the polygon shell, and the Holes Array, the holes
             Polygon pg = new Polygon(Ring, Holes);
         }
-{code:c#}
+```

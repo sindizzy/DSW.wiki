@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Mutli Polygon Feature
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Data
 Imports DotSpatial.Geometries
 
@@ -22,4 +22,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	fs.AddFeature(f)
 	fs.SaveAs("C:\Temp\test.shp", True)
 End Sub
-{code:vb.net}
+```

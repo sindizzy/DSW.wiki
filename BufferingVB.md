@@ -1,6 +1,6 @@
 ## This code demonstrates how to open an existing shapefile as a new feature set using the System.Spatial.Desktop library and then buffer the feature set.
 
-{code:vb.net}
+```visualbasic
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 
@@ -15,4 +15,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	'Saves the buffered feature set as a new file.
 	[iF](iF).SaveAs("C:\Temp" & vbCr & "oads_buffer.shp", True)
 End Sub
-{code:vb.net}
+```

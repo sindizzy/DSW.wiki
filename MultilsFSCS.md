@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Line Feature Set
 
-{code:c#}
+```cs
 using DotSpatial.Data;
 using DotSpatial.Topology;
 
@@ -22,4 +22,4 @@ using DotSpatial.Topology;
             }
             fs.SaveAs("C:\\Temp\\test.shp", true);
         }
-{code:c#}
+```

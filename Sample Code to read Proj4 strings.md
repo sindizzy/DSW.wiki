@@ -1,7 +1,7 @@
 ## Sample code that demonstrates how to read a prog4 string and then project a point
 
 C# Code
-{code:c#}
+```cs
 using DotSpatial.Projections;
 
         //Code that allows the user to input a Proj4 string and reproject a WGS 1984 GCS to a Proj4 PCS
@@ -19,10 +19,10 @@ using DotSpatial.Projections;
             Reproject.ReprojectPoints(xy, z, pStart, pEnd, 0, 1);
             MessageBox.Show("Reprojection is compelte.");          
         }      
-{code:c#}
+```
 
 VB.net Code
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Projections
 
 'Code that allows the user to input a Proj4 string and reproject a WGS 1984 GCS to a Proj4 PCS
@@ -39,4 +39,4 @@ Private Sub btnProjection_Click(sender As Object, e As EventArgs)
 	Reproject.ReprojectPoints(xy, z, pStart, pEnd, 0, 1)
 	MessageBox.Show("Reprojection is compelte.")
 End Sub
-{code:vb.net}
+```

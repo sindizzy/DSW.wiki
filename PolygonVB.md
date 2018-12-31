@@ -1,6 +1,6 @@
 Sample code for creating a new polygon and calculating the area.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 
@@ -23,4 +23,4 @@ Private Sub btnPolygon_Click(sender As Object, e As EventArgs)
 			'displays the area of the polygon
 			MessageBox.Show("The Area of the polygon is: " & area)
 		End Sub
-{code:vb.net}
+```

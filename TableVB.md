@@ -1,6 +1,6 @@
 ## Sample code for loop through a Feature Set's attribute table and get all the values
 
-{code:vb.net}
+```visualbasic
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 
@@ -13,4 +13,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 		Dim original As Object() = dtOriginal.Rows(row).ItemArray
 	Next
 End Sub
-{code:vb.net}
+```

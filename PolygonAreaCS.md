@@ -1,6 +1,6 @@
 Sample code that will generate a coordinate array, create a polygon from the coordinate array, and calculate the area of the polygon.
 
-{code:c#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -23,4 +23,4 @@ using DotSpatial.Topology.Geometries;
             //Determines that area of the polygon
             Double area = pg.Area;
 }
-{code:c#}
+```

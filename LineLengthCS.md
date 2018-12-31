@@ -1,6 +1,6 @@
 Sample code that will generate random an array of coordinates, creates a linestring from the array of coordinates, and calculates the length of the linestring.
 
-{code:c#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -23,4 +23,4 @@ using DotSpatial.Topology.Geometries;
             length = ls.Length;
  
         }
-{code:c#}
+```

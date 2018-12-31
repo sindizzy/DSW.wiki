@@ -1,6 +1,6 @@
 Sample that demonstrates how to create a multipoint from randomly generated coordinates
 
-{code:c#}
+```cs
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -14,4 +14,4 @@ using DotSpatial.Topology.Geometries;
             }
             MultiPoint Mps = new MultiPoint(c);
         }
-{code:c#}
+```

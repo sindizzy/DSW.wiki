@@ -1,6 +1,6 @@
 Sample code for creating a new linestring and calculating it's length.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 
@@ -21,4 +21,4 @@ Private Sub btnLineString_Click(sender As Object, e As EventArgs)
 			'Displays the length of the linstring
 			MessageBox.Show("The length of the linstring is: " & length)
 		End Sub
-{code:vb.net}
+```

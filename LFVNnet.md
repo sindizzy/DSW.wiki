@@ -1,6 +1,6 @@
 ## This code generates a random linestring from a coordinate array using the Geometry library then creates a line feature using the desktop library.
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Data
 
 Public Partial Class Form1
@@ -20,4 +20,4 @@ Public Partial Class Form1
 		Dim f As New Feature(ls)
 	End Sub
 End Class
-{code:vb.net}
+```

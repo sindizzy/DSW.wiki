@@ -1,6 +1,6 @@
 Sample code for creating a new point
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 
@@ -12,4 +12,4 @@ Private Sub btnCoord_Click(sender As Object, e As EventArgs)
 			'displayes the new point's x and y coordiantes
 			MessageBox.Show(("Point p is: x= " + p.X & " & y= ") + p.Y)
 		End Sub
-{code:vb.net}
+```

@@ -1,6 +1,6 @@
 Sample code that demonstrates how to create a new mulitpolygon from randomly generated coordinates
 
-{code:vb.net}
+```visualbasic
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 
@@ -18,4 +18,4 @@ Private Sub button1_Click(sender As Object, e As EventArgs)
 	Next
 	Dim mpg As New MultiPolygon(pg)
 End Sub
-{code:vb.net}
+```

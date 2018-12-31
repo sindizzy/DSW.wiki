@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the value of a single cell in an attribute table.
 
-{code:c#}
+```cs
 using DotSpatial.Data;
 
  private void btnBuffer_Click(object sender, EventArgs e)
@@ -13,4 +13,4 @@ using DotSpatial.Data;
                 object val = dtOriginal.Rows[row](row)["NAME"](_NAME_);
             }
         }
-{code:c#}
+```
