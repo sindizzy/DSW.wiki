@@ -1,6 +1,6 @@
 Sample code that demonstrates the creation of a new polygon from random points and calculating the area
 
-{code:c#}
+```cs
 using DotSpatial.Topology;
 using DotSpatial.Common;
 
@@ -26,4 +26,4 @@ using DotSpatial.Common;
             //displays the area of the polygon
             MessageBox.Show("The Area of the polygon is: " + area);
         }
-{code:c#}
+```
