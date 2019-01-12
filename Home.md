@@ -43,7 +43,7 @@
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;<a href="http://dotspatial.codeplex.com/wikipage?title=Desktop_SampleCode">click here</a></td>
+<td>&nbsp;<a href="Desktop_SampleCode">click here</a></td>
 </tr>
 <tr>
 <td>
