@@ -52,7 +52,7 @@
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;<a href="DotSpatial%20SDK%20Documentation%20">click&nbsp;here</a></td>
+<td>&nbsp;<a href="DotSpatial%20SDK%20Documentation%20.html">click&nbsp;here</a></td>
 </tr>
 <tr>
 <td>
