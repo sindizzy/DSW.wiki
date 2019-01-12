@@ -59,9 +59,9 @@
 <h3>Developer Getting Started Guide</h3>
 </td>
 <td>&nbsp;</td>
-<td><a href="https://dotspatial.codeplex.com/wikipage?title=Developer%20Getting%20Started&referringTitle=Documentation">&nbsp;</a></td>
+<td><a href="Developer%20Getting%20Started">&nbsp;</a></td>
 <td>&nbsp;</td>
-<td>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Developer%20Getting%20Started&referringTitle=Documentation">click&nbsp;here</a></td>
+<td>&nbsp;<a href="Developer%20Getting%20Started">click&nbsp;here</a></td>
 </tr>
 </tbody>
 </table>
