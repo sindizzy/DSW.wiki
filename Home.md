@@ -24,7 +24,7 @@
 <td><a href="https://dotspatial.codeplex.com/wikipage?title=DotSpatial%20Tutorials&referringTitle=Documentation#DotSpatial1.0">click here</a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=DotSpatial%20Tutorials&referringTitle=Documentation">click here</a></td>
+<td>&nbsp;<a href="DotSpatial%20Tutorials">click here</a></td>
 </tr>
 <tr>
 <td>
