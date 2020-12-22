@@ -34,7 +34,7 @@
 <td><a href="https://dotspatial.codeplex.com/wikipage?title=Video%20Demonstrations&referringTitle=Documentation#anchor1.4">click here</a></td>
 <td><a href="https://dotspatial.codeplex.com/wikipage?title=Video%20Demonstrations&referringTitle=Documentation#anchor1.6">click here
 </a></td>
-<td>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Video%20Demonstrations&referringTitle=Documentation">click here</a></td>
+<td>&nbsp;<a href="Video%20Demonstrations">click here</a></td>
 </tr>
 <tr>
 <td>
