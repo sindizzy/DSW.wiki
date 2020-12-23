@@ -4,7 +4,7 @@ This example was a test case for a bug fix on 11/7/2010.  Make sure you have dow
 
 [Image:MovingPoint2.png)(Image_MovingPoint2.png)
 
-{code: VB.Net}
+```vbnet
 'using DotSpatial.Data;
 'using DotSpatial.Symbology;
 'using DotSpatial.Topology;
@@ -72,4 +72,4 @@ Private Sub MovePoints()
 	map1.Invalidate()
 End Sub
 
-{code: VB.Net}
+```
