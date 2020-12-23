@@ -7,11 +7,11 @@
 <hr>
 <h3><strong>Library Specific Documentation</strong></h3>
 <ul>
-<li><strong><span style="font-weight:normal"><a href="/wikipage?title=DotSpatial.Projections&referringTitle=Documentation">DotSpatial.Projections</a>&nbsp;</span></strong>
-</li><li><strong><span style="font-weight:normal"><a href="/wikipage?title=DotSpatial.Topology&referringTitle=Documentation">DotSpatial.Topology</a>&nbsp;</span></strong>
-</li><li><strong><span style="font-weight:normal"><a href="/wikipage?title=DotSpatial.Data&referringTitle=Documentation">DotSpatial.Data</a>&nbsp;</span></strong>
-</li><li><strong><span style="font-weight:normal"><a href="http://dotspatial.codeplex.com/wikipage?title=DotSpatial.Positioning">DotSpatial.Positioning</a></span></strong>
-</li><li><a href="http://dotspatial.codeplex.com/wikipage?title=DotSpatial.Controls">DotSpatial.Controls</a>
+<li><strong><span style="font-weight:normal"><a href="DotSpatial.Projections">DotSpatial.Projections</a>&nbsp;</span></strong>
+</li><li><strong><span style="font-weight:normal"><a href="DotSpatial.Topology">DotSpatial.Topology</a>&nbsp;</span></strong>
+</li><li><strong><span style="font-weight:normal"><a href="DotSpatial.Data">DotSpatial.Data</a>&nbsp;</span></strong>
+</li><li><strong><span style="font-weight:normal"><a href="DotSpatial.Positioning">DotSpatial.Positioning</a></span></strong>
+</li><li><a href="DotSpatial.Controls">DotSpatial.Controls</a>
 </li></ul>
 <hr>
 <div style="text-align:center">
