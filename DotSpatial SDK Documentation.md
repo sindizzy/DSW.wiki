@@ -1,7 +1,7 @@
 
 <h3><strong>DotSpatial SDK Style Documentation</strong></h3>
 <ul>
-<li>View the&nbsp;<a href="http://www.mapwindow.org/downloads/documentation/dotspatial-1.0/Index.html">SDK-style documentation online</a>&nbsp;or download the software development kit (SDK) style DotSpatial API documentation as a&nbsp;<a href="http://www.mapwindow.org/downloads/documentation/dotspatial-1.0/DotSpatial-1.0-Docs.7z">single
+<li>View the&nbsp;<a href="http://www.mapwindow.org/downloads/documentation/dotspatial-1.0/Index.html">SDK-style documentation online</a>&nbsp;or download the software development kit (SDK) style DotSpatial API documentation as a&nbsp;<a href="https://github.com/DotSpatial/DotSpatial/blob/master/Source/Documentation/DotSpatial.chm">single
  chm file</a>&nbsp;(use<a title="7-zip" href="http://www.7-zip.org/" target="_blank">&nbsp;7-Zip</a>&nbsp;to extract it).&nbsp;
 </li></ul>
 <hr>
