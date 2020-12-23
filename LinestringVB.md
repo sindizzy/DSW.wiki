@@ -20,5 +20,5 @@ Private Sub btnLineString_Click(sender As Object, e As EventArgs)
 			length = ls.Length
 			'Displays the length of the linstring
 			MessageBox.Show("The length of the linstring is: " & length)
-		End Sub
+End Sub
 ```

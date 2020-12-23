@@ -22,5 +22,5 @@ Private Sub btnPolygon_Click(sender As Object, e As EventArgs)
 			area = pg.Area
 			'displays the area of the polygon
 			MessageBox.Show("The Area of the polygon is: " & area)
-		End Sub
+End Sub
 ```

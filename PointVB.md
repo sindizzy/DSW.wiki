@@ -11,5 +11,5 @@ Private Sub btnCoord_Click(sender As Object, e As EventArgs)
 			Dim p As New Point(c)
 			'displayes the new point's x and y coordiantes
 			MessageBox.Show(("Point p is: x= " + p.X & " & y= ") + p.Y)
-		End Sub
+End Sub
 ```
