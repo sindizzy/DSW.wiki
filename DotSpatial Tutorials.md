@@ -51,7 +51,7 @@
 </tbody>
 </table>
 <hr>
-<p><a href="Should%20I%20create%20an%20extension%20or%20an%20application%3f">Should I create an extension or an application</a>?</p>
+<p><a href="Should%20I%20create%20an%20extension%20or%20an%20application_">Should I create an extension or an application</a>?</p>
 <h3 style="text-align:center">Extension Development</h3>
 <p><a href="http://mudnug.wordpress.com/2012/01/27/how-to-create-an-extension-for-dotspatial-desktop-mapping-gis/">How to Create an Extension</a></p>
 <p><a href="http://mudnug.wordpress.com/2012/04/10/create-an-extension-to-import-an-excel-worksheet/">Create an Extension to Import an Excel Worksheet</a></p>
