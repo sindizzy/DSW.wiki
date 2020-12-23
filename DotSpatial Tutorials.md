@@ -33,7 +33,7 @@
 <td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 6.zip">DotSpatialTutorial 6</a></td>
 </tr>
 <tr>
-<td><a href="DotSpatial Tutorials_DotSpatial_Tutorial_7.docx">Tutorial (7) Label operations</a></td>
+<td><a href="DotSpatial Tutorials_DotSpatial_7_Label Operations.docx">Tutorial (7) Label operations</a></td>
 <td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 7.zip">DotSpatialTutorial 7</a></td>
 </tr>
 <tr>
@@ -41,7 +41,7 @@
 <td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 8.zip">DotSpatialTutorial 8</a></td>
 </tr>
 <tr>
-<td><a href="DotSpatial Tutorials_DotSpatial_Tutorial_9.docx">Tutorial (9) Accessing GDAL data provider in DotSpatial</a></td>
+<td><a href="DotSpatial Tutorials_DotSpatial_9_GDAL.docx">Tutorial (9) Accessing GDAL data provider in DotSpatial</a></td>
 <td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 9.zip">DotSpatialTutorial 9</a></td>
 </tr>
 <tr>
