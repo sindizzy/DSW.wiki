@@ -1,6 +1,6 @@
 Sample code for creating a new point
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 
