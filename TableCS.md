@@ -6,13 +6,13 @@ using DotSpatial.Topology;
 using DotSpatial.Data;
 
  private void btnBuffer_Click(object sender, EventArgs e)
-        {
-            IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Municipalities.shp");
-            fs.FillAttributes();
-            DataTable dtOriginal = fs.DataTable;
-            for (int row = 0; row < dtOriginal.Rows.Count; row++)
-            {
-                object[]() original = dtOriginal.Rows[row](row).ItemArray;
-            }
-        }
+ {
+     IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Municipalities.shp");
+     fs.FillAttributes();
+     DataTable dtOriginal = fs.DataTable;
+     for (int row = 0; row < dtOriginal.Rows.Count; row++)
+     {
+         object[]() original = dtOriginal.Rows[row](row).ItemArray;
+     }
+ }
 ```

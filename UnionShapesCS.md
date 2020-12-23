@@ -5,13 +5,13 @@ This example shows how to use a newly added extension method that allows for int
 [Image:UnionIntersecting.png)(Image_UnionIntersecting.png)
 
 ```cs
-        public void UnionShapes()
-        {
-            IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Centroids.shp");
-            IFeatureSet result = fs.UnionShapes(ShapeRelateType.Intersecting);
-            SaveFileDialog sfd = new SaveFileDialog();
-            sfd.Filter = "**Shapefiles (**.shp)|**.shp";
-            if (sfd.ShowDialog() != DialogResult.OK) return;
-            result.SaveAs(sfd.FileName, true);
-        }
+public void UnionShapes()
+{
+    IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Centroids.shp");
+    IFeatureSet result = fs.UnionShapes(ShapeRelateType.Intersecting);
+    SaveFileDialog sfd = new SaveFileDialog();
+    sfd.Filter = "**Shapefiles (**.shp)|**.shp";
+    if (sfd.ShowDialog() != DialogResult.OK) return;
+    result.SaveAs(sfd.FileName, true);
+}
 ```

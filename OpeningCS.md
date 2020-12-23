@@ -3,9 +3,9 @@
 ```cs
 using DotSpatial.Data;
 
-  public void OpeningFS()
-        {
-           //Pass in the file path for the standard shapefile that will be opened
-           IFeatureSet fs = FeatureSet.Open("C:\\Temp\\roads.shp");  
-        }
+public void OpeningFS()
+{
+   //Pass in the file path for the standard shapefile that will be opened
+   IFeatureSet fs = FeatureSet.Open("C:\\Temp\\roads.shp");  
+}
 ```
