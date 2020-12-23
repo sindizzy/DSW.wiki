@@ -10,43 +10,43 @@
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460433">Tutorial (1) Working with DotSpatial controls</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460446">DotSpatialTutorial 1</a>&nbsp;</td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 1.zip">DotSpatialTutorial 1</a>&nbsp;</td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460438">Tutorial (2) Working with DotSpatial Symbology and Attribute table</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460447">DotSpatialTutorial 2</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 2.zip">DotSpatialTutorial 2</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460439">Tutorial (3) Raster data operations in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460448">DotSpatialTutorial 3</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 3.zip">DotSpatialTutorial 3</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460440">Tutorial (4) Shape file, Attribute table operations and Printing map in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460449">DotSpatialTutorial 4</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 4.zip">DotSpatialTutorial 4</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460441">Tutorial (5) Projection Explorer in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460450">DotSpatialTutorial 5</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 5.zip">DotSpatialTutorial 5</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460442">Tutorial (6) Raster Vector Data Analysis in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460451">DotSpatialTutorial 6</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 6.zip">DotSpatialTutorial 6</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1462624">Tutorial (7) Label operations</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460452">DotSpatialTutorial 7</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 7.zip">DotSpatialTutorial 7</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460444">Tutorial (8) Create a custom plug-in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460453">DotSpatialTutorial 8</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 8.zip">DotSpatialTutorial 8</a></td>
 </tr>
 <tr>
 <td><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460445">Tutorial (9) Accessing GDAL data provider in DotSpatial</a></td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=1460454">DotSpatialTutorial 9</a></td>
+<td>&nbsp;<a href="DotSpatial Tutorials_Tutorial 9.zip">DotSpatialTutorial 9</a></td>
 </tr>
 <tr>
 <td>Testing Data ~ US states shape file</td>
-<td>&nbsp;<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=dotspatial&DownloadId=242712">states.zip</a></td>
+<td>&nbsp;<a href="states.zip">states.zip</a></td>
 </tr>
 </tbody>
 </table>
