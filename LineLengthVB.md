@@ -1,6 +1,6 @@
 Sample code that demonstrates how to calculate the length of a linestring.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the number of rows in a feature set.
 
-```visualbasic
+```vbnet
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 

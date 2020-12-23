@@ -1,6 +1,6 @@
 Sample code that demonstrates how to buffer a randomly generated point.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

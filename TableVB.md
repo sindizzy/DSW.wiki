@@ -1,6 +1,6 @@
 ## Sample code for loop through a Feature Set's attribute table and get all the values
 
-```visualbasic
+```vbnet
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 

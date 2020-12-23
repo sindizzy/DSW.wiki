@@ -1,6 +1,6 @@
 Sample code that demonstrates how to create a multilinestring from randomly generated coordinates.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Polygon Feature Set
 
-```visualbasic
+```vbnet
 Imports System.Spatial.Data
 Imports System.Spatial.Geometries
 

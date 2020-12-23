@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to open an existing shapefile and save that shapefile with a new file name.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Data
 
 Private Sub button1_Click(sender As Object, e As EventArgs)

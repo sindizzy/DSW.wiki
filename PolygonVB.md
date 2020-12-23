@@ -1,6 +1,6 @@
 Sample code for creating a new polygon and calculating the area.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 

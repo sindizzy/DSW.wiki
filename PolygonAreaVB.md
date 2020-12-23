@@ -1,6 +1,6 @@
 Sample code demonstrating how to calculate the area of a polygon.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

@@ -1,6 +1,6 @@
 ## This code demonstrates how to open an existing shapefile as a new feature set using the System.Spatial.Desktop library and then buffer the feature set.
 
-```visualbasic
+```vbnet
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the value of a single cell in an attribute table.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Data
 Imports System.Windows.Forms
 

@@ -1,6 +1,6 @@
 Sample code for creating a new linestring and calculating it's length.
 
-```vbscript
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Common
 

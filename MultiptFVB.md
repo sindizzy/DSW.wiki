@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Point Feature
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Data
 Imports DotSpatial.Geometries
 

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Line Feature Set
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Data
 Imports DotSpatial.Geometries
 

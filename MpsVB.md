@@ -1,6 +1,6 @@
 Sample that demonstrates how to create a multipoint from randomly generated coordinates
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

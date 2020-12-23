@@ -1,6 +1,6 @@
 Sample code demonstrating how to create a polygon that contains holes.
 
-```visualbasic
+```vbnet
 Imports DotSpatial.Geometries
 Imports DotSpatial.Topology.Geometries
 

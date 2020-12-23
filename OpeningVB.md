@@ -1,6 +1,6 @@
 ## This code demonstrates how to open an existing shapefile as a new feature set using the DotSpatial.Data library.
 
-```visualbasic
+```vbnet
 Imports System.Windows.Forms
 Imports DotSpatial.Data
 
