@@ -17,7 +17,7 @@ This page documents how to access the basic functions within this library.
 
   * Creating a new multipoint [C#](MpsCS) [VB.net](MpsVB)
 
-  * Creating a new multilinestring [C#](MlsCS) [VB.net]()MlsVB]
+  * Creating a new multilinestring [C#](MlsCS) [VB.net](MlsVB)
 
   * Creating a new multipolygon [C#](MpgCS) [VB.net](MpgVB)
 
