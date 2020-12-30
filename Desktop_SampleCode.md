@@ -60,7 +60,7 @@ C#</a></p>
 <p><a name="projections"></a>&nbsp;</p>
 <hr>
 <h3>This sample code demonstrates the basic function of the DotSpatial.Projections library.</h3>
-<p>Reading ESRI .prj files&nbsp;<a href="ReadESRIPrjFiles">C#</a>&nbsp;<a href="ReadESRIPrjFiles.html">VB.net</a><br>
+<p>Reading ESRI .prj files&nbsp;<a href="ReadESRIPrjFiles">C#</a>&nbsp;<a href="ReadESRIPrjFiles">VB.net</a><br>
 Reading Proj4 strings<a href="ReadProj4Strings">&nbsp;C#</a>&nbsp;<a href="ReadProj4Strings">VB.net</a><br>
 Reproject a point using a Known Coordinate Systems&nbsp;<a href="Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#c">C#</a>&nbsp;<a href="Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#vb">VB.net</a><br>
 Adding a Geographic Coordinate System to a Feature Set&nbsp;<a href="Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set">C#</a>&nbsp;<a href="Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set">VB.net</a></p>
