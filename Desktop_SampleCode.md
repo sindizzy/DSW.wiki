@@ -60,27 +60,27 @@ C#</a></p>
 <p><a name="projections"></a>&nbsp;</p>
 <hr>
 <h3>This sample code demonstrates the basic function of the DotSpatial.Projections library.</h3>
-<p>Reading ESRI .prj files&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=ReadESRIPrjFiles&referringTitle=DotSpatial.Projections#c">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=ReadESRIPrjFiles&referringTitle=DotSpatial.Projections#vb">VB.net</a><br>
-Reading Proj4 strings<a href="https://dotspatial.codeplex.com/wikipage?title=ReadProj4Strings&referringTitle=DotSpatial.Projections#c">&nbsp;C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=ReadProj4Strings&referringTitle=DotSpatial.Projections#vb">VB.net</a><br>
-Reproject a point using a Known Coordinate Systems&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#c">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#vb">VB.net</a><br>
-Adding a Geographic Coordinate System to a Feature Set&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set&referringTitle=DotSpatial.Projections#c">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set&referringTitle=DotSpatial.Projections#vb">VB.net</a></p>
+<p>Reading ESRI .prj files&nbsp;<a href="ReadESRIPrjFiles">C#</a>&nbsp;<a href="ReadESRIPrjFiles&referringTitle=DotSpatial.Projections#vb">VB.net</a><br>
+Reading Proj4 strings<a href="ReadProj4Strings">&nbsp;C#</a>&nbsp;<a href="ReadProj4Strings&referringTitle=DotSpatial.Projections#vb">VB.net</a><br>
+Reproject a point using a Known Coordinate Systems&nbsp;<a href="Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#c">C#</a>&nbsp;<a href="Projecting%20to%20USA%20Contiguous%20Lambert%20Conformal%20Conic&referringTitle=UseKnownCoordinateSystems#vb">VB.net</a><br>
+Adding a Geographic Coordinate System to a Feature Set&nbsp;<a href="Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set">C#</a>&nbsp;<a href="Adding%20a%20Geographic%20Coordinate%20System%20to%20a%20Feature%20Set&referringTitle=DotSpatial.Projections#vb">VB.net</a></p>
 <p><a name="topology"></a></p>
 <hr>
 <h3><strong>This sample code demonstrates the basic function of the DotSpatial.Topology library</strong></h3>
 <p>This page documents how to access the basic functions within this library.<br>
 Point/Line.Polygon<br>
-Creating a new point&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PointCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PointVB&referringTitle=SampleCode">VB.net</a><br>
-Creating a new linestring&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=linestringCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=LinestringVB&referringTitle=SampleCode">VB.net</a><br>
-Creating a new polygon&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PolygonCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PolygonVB&referringTitle=SampleCode">VB.net</a><br>
-Creating a new polygon with holes&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=HolesCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=HolesVB&referringTitle=SampleCode">VB.net</a><br>
+Creating a new point&nbsp;<a href="PointCS">C#</a>&nbsp;<a href="PointVB">VB.net</a><br>
+Creating a new linestring&nbsp;<a href="linestringCS">C#</a>&nbsp;<a href="LinestringVB">VB.net</a><br>
+Creating a new polygon&nbsp;<a href="PolygonCS">C#</a>&nbsp;<a href="PolygonVB">VB.net</a><br>
+Creating a new polygon with holes&nbsp;<a href="HolesCS">C#</a>&nbsp;<a href="HolesVB">VB.net</a><br>
 <br>
 MultiPoint/Line/Polygon<br>
-Creating a new multipoint&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=MpsCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=MpsVB&referringTitle=SampleCode">VB.net</a><br>
-Creating a new multilinestring&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=MlsCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=%5dMlsVB&referringTitle=SampleCode">VB.net</a><br>
-Creating a new multipolygon&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=MpgCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=MpgVB&referringTitle=SampleCode">VB.net</a><br>
+Creating a new multipoint&nbsp;<a href="MpsCS">C#</a>&nbsp;<a href="MpsVB">VB.net</a><br>
+Creating a new multilinestring&nbsp;<a href="MlsCS">C#</a>&nbsp;<a href="%5dMlsVB">VB.net</a><br>
+Creating a new multipolygon&nbsp;<a href="MpgCS">C#</a>&nbsp;<a href="MpgVB">VB.net</a><br>
 <br>
 Basic geometric calculations<br>
-Determining the length of a line&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=LineLengthCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=LineLengthVB&referringTitle=SampleCode">VB.net</a><br>
-Determining the area of a polygon&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PolygonAreaCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=PolygonAreaVB&referringTitle=SampleCode">VB.net</a><br>
-Buffering a point&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=BufferCS&referringTitle=SampleCode">C#</a>&nbsp;<a href="https://dotspatial.codeplex.com/wikipage?title=BufferVB&referringTitle=SampleCode">VB.net</a></p>
+Determining the length of a line&nbsp;<a href="LineLengthCS">C#</a>&nbsp;<a href="LineLengthVB">VB.net</a><br>
+Determining the area of a polygon&nbsp;<a href="PolygonAreaCS">C#</a>&nbsp;<a href="PolygonAreaVB">VB.net</a><br>
+Buffering a point&nbsp;<a href="BufferCS">C#</a>&nbsp;<a href="BufferVB">VB.net</a></p>
 </div><div class="ClearBoth"></div>
