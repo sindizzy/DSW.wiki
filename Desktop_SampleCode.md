@@ -55,7 +55,7 @@ Point in Polygon Testing <a href="PointInPolygonCS">
 C#</a><br>
 <br>
 <strong>Create New Vectors</strong><br>
-Quickly Add Many Features to a FeatureSet <a href="/wikipage?title=AddingManyShapesCS">
+Quickly Add Many Features to a FeatureSet <a href="AddingManyShapesCS">
 C#</a></p>
 <p><a name="projections"></a>&nbsp;</p>
 <hr>
