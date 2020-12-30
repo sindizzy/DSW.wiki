@@ -36,7 +36,7 @@ End Class
 
 Sample Code for C#
 
-```cs
+```csharp
 Imports DotSpatial.Projections
 
 //Code for defining a geographic coordinate system for a feature set

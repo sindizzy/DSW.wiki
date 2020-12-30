@@ -1,6 +1,6 @@
 Sample code showing how to generate a polygon from random points that contains a hole.
 
-```cs
+```csharp
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 

@@ -1,6 +1,6 @@
 Sample that demonstrates how to create a multipoint from randomly generated coordinates
 
-```cs
+```csharp
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 

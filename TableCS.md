@@ -1,6 +1,6 @@
 ## Sample code for loop through a Feature Set's attribute table and get all the values
 
-```cs
+```csharp
 using System.Windows.Forms;
 using DotSpatial.Topology;
 using DotSpatial.Data;

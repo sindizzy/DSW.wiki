@@ -1,6 +1,6 @@
 Sample code that demonstrates how to buffer a randomly generated point.
 
-```cs
+```csharp
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 

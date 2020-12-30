@@ -1,6 +1,6 @@
 This code demonstrates the method for declaring a new coordinate and creating a point from that coordinate. 
 
-```cs
+```csharp
 using DotSpatial.Topology;
 using DotSpatial.Common;
 

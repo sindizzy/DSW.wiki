@@ -4,7 +4,7 @@ This example shows how to use a newly added extension method that allows for int
 
 [Image:UnionIntersecting.png)(Image_UnionIntersecting.png)
 
-```cs
+```csharp
 public void UnionShapes()
 {
     IFeatureSet fs = FeatureSet.Open(@"C:\[Your File Path](Your-File-Path)\Centroids.shp");

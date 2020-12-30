@@ -1,6 +1,6 @@
 ## This code demonstrates how to open an existing shapefile as a new feature set using the System.Spatial.Desktop library and then buffer the feature set.
 
-```cs
+```csharp
 using System.Spatial.Data;
 
 private void button1_Click(object sender, EventArgs e)

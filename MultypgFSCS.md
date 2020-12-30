@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Polygon Feature Set
 
-```cs
+```csharp
 using DotSpatial.Data;
 using DotSpatial.Topology;
 

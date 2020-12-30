@@ -1,7 +1,7 @@
 This is sample code for reprojecting a point by reading a Proj4 String
 
 C# Sample Code
-```cs
+```csharp
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;

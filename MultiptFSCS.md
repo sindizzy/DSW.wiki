@@ -1,6 +1,6 @@
 ##  Sample code that demonstrates how to create a new Multi Point Feature Set
 
-```cs
+```csharp
 using DotSpatial.Data;
 using DotSpatial.Topology;
 

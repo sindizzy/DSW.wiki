@@ -2,6 +2,6 @@
 some VB code with tag
 ```
 
-```cs
+```csharp
 some C# code tag
 ```

@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to create a Multi Line Feature
 
-```cs
+```csharp
 using DotSpatial.Data;
 using DotSpatial.Geometries;
 

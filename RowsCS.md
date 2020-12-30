@@ -1,6 +1,6 @@
 ## Sample code that demonstrates how to get the number of rows in a feature set.
 
-```cs
+```csharp
 using System.Windows.Forms;
 using DotSpatial.Data;
 

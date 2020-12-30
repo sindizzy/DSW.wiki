@@ -5,7 +5,7 @@ This example was a test case for a bug fix on 11/7/2010.  Make sure you have dow
 [Image:MovingPoint2.png)(Image_MovingPoint2.png)
 
 
-```cs
+```csharp
 
         //using DotSpatial.Data;
         //using DotSpatial.Symbology;

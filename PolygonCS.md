@@ -1,6 +1,6 @@
 Sample code that demonstrates the creation of a new polygon from random points and calculating the area
 
-```cs
+```csharp
 using DotSpatial.Topology;
 using DotSpatial.Common;
 

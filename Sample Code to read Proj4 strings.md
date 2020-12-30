@@ -1,7 +1,7 @@
 ## Sample code that demonstrates how to read a prog4 string and then project a point
 
 C# Code
-```cs
+```csharp
 using DotSpatial.Projections;
 
         //Code that allows the user to input a Proj4 string and reproject a WGS 1984 GCS to a Proj4 PCS
