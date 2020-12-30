@@ -1,6 +1,6 @@
 Sample code that demonstrates how to create a new mulitpolygon from randomly generated coordinates
 
-{code: c#}
+```csharp
 using DotSpatial.Geometries;
 using DotSpatial.Topology.Geometries;
 
@@ -21,4 +21,4 @@ using DotSpatial.Topology.Geometries;
     }
     MultiPolygon mpg = new MultiPolygon(pg);
 }
-{code: c#}
+```

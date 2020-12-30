@@ -1,6 +1,6 @@
 ## This code generates a random linestring from a coordinate array using the Geometry library then creates a line feature using the desktop library.
 
-{code: C#}
+```csharp
 using DotSpatial.Data;
 using DotSpatial.Topology;
 
@@ -34,4 +34,4 @@ namespace SampleCode
 
     }
 }
-{code:C#}
+```
