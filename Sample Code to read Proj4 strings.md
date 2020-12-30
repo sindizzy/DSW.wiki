@@ -22,7 +22,7 @@ using DotSpatial.Projections;
 ```
 
 VB.net Code
-```visualbasic
+```vbscript
 Imports DotSpatial.Projections
 
 'Code that allows the user to input a Proj4 string and reproject a WGS 1984 GCS to a Proj4 PCS

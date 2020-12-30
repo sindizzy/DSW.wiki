@@ -41,7 +41,7 @@ namespace Sample_Code_Reading_Proj4
 ```
 
 VB.Net Sample Code
-```visualbasic
+```vbscript
 Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.Data

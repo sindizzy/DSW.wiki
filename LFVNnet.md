@@ -1,6 +1,6 @@
 ## This code generates a random linestring from a coordinate array using the Geometry library then creates a line feature using the desktop library.
 
-```visualbasic
+```vbscript
 Imports DotSpatial.Data
 
 Public Partial Class Form1

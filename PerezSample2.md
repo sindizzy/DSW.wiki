@@ -1,4 +1,4 @@
-```visualbasic
+```vbscript
 some VB code with tag
 ```
 
