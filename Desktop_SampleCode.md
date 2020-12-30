@@ -6,56 +6,56 @@
 <hr>
 </div>
 <h3>This sample code demonstrates the basic function of the DotSpatial.Data library.</h3>
-<p>Creating a Line Feature <a href="/wikipage?title=LFCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=LFVNnet&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Opening an Existing Feature Set <a href="/wikipage?title=OpeningCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=OpeningVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Buffering a Feature Set <a href="/wikipage?title=BufferingCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=BufferingVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Determining the number of rows in a Feature Set <a href="/wikipage?title=RowsCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=RowsVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Getting the entire Attribute Table <a href="/wikipage?title=TableCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=TableVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Getting a value from an Attribute Table <a href="/wikipage?title=TableSingleCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=TableSinlgeVB&referringTitle=Desktop_SampleCode">
+<p>Creating a Line Feature <a href="LFCS">
+C#</a> <a href="LFVNnet">VB.Net</a><br>
+Opening an Existing Feature Set <a href="OpeningCS">
+C#</a> <a href="OpeningVB">VB.Net</a><br>
+Buffering a Feature Set <a href="BufferingCS">
+C#</a> <a href="BufferingVB">VB.Net</a><br>
+Determining the number of rows in a Feature Set <a href="RowsCS">
+C#</a> <a href="RowsVB">VB.Net</a><br>
+Getting the entire Attribute Table <a href="TableCS">
+C#</a> <a href="TableVB">VB.Net</a><br>
+Getting a value from an Attribute Table <a href="TableSingleCS">
+C#</a> <a href="TableSinlgeVB">
 VB.Net</a><br>
-Saving a FeatureSet as a new shapefile <a href="/wikipage?title=SaveCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=SaveVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Union the intersecting shapes in a featureset <a href="/wikipage?title=UnionShapesCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=UnionShapesVB&referringTitle=Desktop_SampleCode">
+Saving a FeatureSet as a new shapefile <a href="SaveCS">
+C#</a> <a href="SaveVB">VB.Net</a><br>
+Union the intersecting shapes in a featureset <a href="UnionShapesCS">
+C#</a> <a href="UnionShapesVB">
 VB.Net</a></p>
 <p><strong>Feature Sets</strong><br>
-Creating a Point Feature Set <a href="/wikipage?title=MultiptFSCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=MultiptFSVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Creating a Line Feature Set <a href="/wikipage?title=MultilsFSCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=MultilsFSVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Creating a Polygon Feature Set <a href="/wikipage?title=MultypgFSCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=MultipgFSVB&referringTitle=Desktop_SampleCode">VB.Net</a><br>
-Create a layer of random Points, then move them <a href="/wikipage?title=RandomPoints&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=RandomPointsVB&referringTitle=Desktop_SampleCode">
+Creating a Point Feature Set <a href="MultiptFSCS">
+C#</a> <a href="MultiptFSVB">VB.Net</a><br>
+Creating a Line Feature Set <a href="MultilsFSCS">
+C#</a> <a href="MultilsFSVB">VB.Net</a><br>
+Creating a Polygon Feature Set <a href="MultypgFSCS">
+C#</a> <a href="MultipgFSVB">VB.Net</a><br>
+Create a layer of random Points, then move them <a href="RandomPoints">
+C#</a> <a href="RandomPointsVB">
 VB.Net</a><br>
-Create a polygon feature set and add two attribute columns <a href="/wikipage?title=CreateAttributes&referringTitle=Desktop_SampleCode">
+Create a polygon feature set and add two attribute columns <a href="CreateAttributes">
 C#</a><br>
-Showing Multiple images on one layer <a href="/wikipage?title=Multiple%20images%20on%20one%20layer&referringTitle=Desktop_SampleCode">
+Showing Multiple images on one layer <a href="Multiple%20images%20on%20one%20layer">
 C#</a> <br>
 <br>
 <strong>Raster</strong><br>
-Opening a Raster and getting various values <a href="/wikipage?title=RasterCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=RasterVB&referringTitle=Desktop_SampleCode">VB.net</a><br>
-Converting to Raster&lt;int&gt; type and reading integer values. <a href="/wikipage?title=ToIntRasterCS&referringTitle=Desktop_SampleCode">
-C#</a> <a href="/wikipage?title=ToIntRasterVB&referringTitle=Desktop_SampleCode">
+Opening a Raster and getting various values <a href="RasterCS">
+C#</a> <a href="RasterVB">VB.net</a><br>
+Converting to Raster&lt;int&gt; type and reading integer values. <a href="ToIntRasterCS">
+C#</a> <a href="ToIntRasterVB">
 VB.Net</a><br>
 <br>
 <strong>Shapes</strong><br>
-Cycle through the shapes, parts and vertices (without using geometries) <a href="/wikipage?title=CycleThroughVerticesCS&referringTitle=Desktop_SampleCode">
+Cycle through the shapes, parts and vertices (without using geometries) <a href="CycleThroughVerticesCS">
 C#</a><br>
-Generate FeatureSets from WKB <a href="/wikipage?title=WKBFeatureSetsCS&referringTitle=Desktop_SampleCode">
+Generate FeatureSets from WKB <a href="WKBFeatureSetsCS">
 C#</a><br>
-Point in Polygon Testing <a href="/wikipage?title=PointInPolygonCS&referringTitle=Desktop_SampleCode">
+Point in Polygon Testing <a href="PointInPolygonCS">
 C#</a><br>
 <br>
 <strong>Create New Vectors</strong><br>
-Quickly Add Many Features to a FeatureSet <a href="/wikipage?title=AddingManyShapesCS&referringTitle=Desktop_SampleCode">
+Quickly Add Many Features to a FeatureSet <a href="/wikipage?title=AddingManyShapesCS">
 C#</a></p>
 <p><a name="projections"></a>&nbsp;</p>
 <hr>
